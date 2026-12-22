@@ -1,0 +1,136 @@
+_schema-version: 3.3.0
+ID: rfc_test1
+description: BOM FID Report
+version: 1.0.0
+modules:
+- name: rfc_test1-srv
+  type: nodejs
+  path: gen/srv
+  requires:
+  - name: rfc_test1-connectivity
+  - name: rfc_test1-destination-service
+  - name: uaa_rfc_test1
+  provides:
+  - name: srv-api
+    properties:
+      srv-url: ${default-url}
+  parameters:
+    buildpack: nodejs_buildpack
+    instances: 1
+  build-parameters:
+    builder: npm-ci
+- name: rfc_test1-destination-content
+  type: com.sap.application.content
+  path: ..
+  requires:
+  - name: rfc_test1-destination-service
+    parameters:
+      content-target: true
+  - name: rfc_test1_html_repo_host
+    parameters:
+      service-key:
+        name: rfc_test1_html_repo_host-key
+  - name: uaa_rfc_test1
+    parameters:
+      service-key:
+        name: uaa_rfc_test1-key
+  parameters:
+    content:
+      instance:
+        destinations:
+        - Name: rfc_test1_rfc_test1_html_repo_host
+          ServiceInstanceName: rfc_test1-html5-app-host-service
+          ServiceKeyName: rfc_test1_html_repo_host-key
+          sap.cloud.service: rfc_test1
+        - Authentication: OAuth2UserTokenExchange
+          Name: rfc_test1_uaa_rfc_test1
+          ServiceInstanceName: rfc_test1-xsuaa-service
+          ServiceKeyName: uaa_rfc_test1-key
+          sap.cloud.service: rfc_test1
+        existing_destinations_policy: ignore
+  build-parameters:
+    no-source: true
+- name: rfc_test1-app-content
+  type: com.sap.application.content
+  path: .
+  requires:
+  - name: rfc_test1_html_repo_host
+    parameters:
+      content-target: true
+  build-parameters:
+    build-result: resources
+    requires:
+    - artifacts:
+      - rfc_test1.zip
+      name: rfc_test1
+      target-path: resources/
+- name: rfc_test1
+  type: html5
+  path: app/rfc_test1
+  build-parameters:
+    build-result: dist
+    builder: custom
+    commands:
+    - npm install
+    - npm run build:cf
+    supported-platforms: []
+resources:
+
+- name: rfc_test1-connectivity
+  type: org.cloudfoundry.managed-service
+  parameters:
+    service: connectivity
+    service-plan: lite
+- name: rfc_test1-destination-service
+  type: org.cloudfoundry.managed-service
+  parameters:
+    config:
+      HTML5Runtime_enabled: true
+      init_data:
+        instance:
+          destinations:
+          - Authentication: NoAuthentication
+            HTML5.DynamicDestination: true
+            HTML5.ForwardAuthToken: true
+            Name: rfc_test1-srv-api
+            ProxyType: Internet
+            Type: HTTP
+            URL: ~{srv-api/srv-url}
+            webIDEAdditionalData: full_url
+            webIDEEnabled: true
+            webIDEUsage: odata_gen
+          - Authentication: NoAuthentication
+            Name: ui5
+            ProxyType: Internet
+            Type: HTTP
+            URL: https://ui5.sap.com
+          existing_destinations_policy: update
+      version: 1.0.0
+    service: destination
+    service-name: rfc_test1-destination-service
+    service-plan: lite
+  requires:
+  - name: srv-api
+- name: rfc_test1_html_repo_host
+  type: org.cloudfoundry.managed-service
+  parameters:
+    service: html5-apps-repo
+    service-name: rfc_test1-html5-app-host-service
+    service-plan: app-host
+- name: uaa_rfc_test1
+  type: org.cloudfoundry.managed-service
+  parameters:
+    path: ./xs-security.json
+    service: xsuaa
+    service-name: rfc_test1-xsuaa-service
+    service-plan: application
+
+parameters:
+  deploy_mode: html5-repo
+  enable-parallel-deployments: true
+build-parameters:
+  before-all:
+  - builder: custom
+    commands:
+    - npm install
+    - npx cds build --production

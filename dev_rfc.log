@@ -1,0 +1,831 @@
+﻿
+**** Log file opened at 2026-12-14 09:36:22.032488 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 16486
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-8fsbx
+IP address                : 100.96.204.47
+IPv6 address              : fe80::1400:80ff:fe1e:ef92
+Global trace level        : 0
+
+2026-12-14 09:36:22.032503 [140363800958656] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-14 09:36:22.032506 [140363800958656] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-14 09:36:22.038935 [140363800958656] >> Error entry
+	[Handle: 140363289363936	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: -102, Code: RFC_COMMUNICATION_FAILURE, Message: 
+ERROR       service 'sapmsRQ2' unknown
+TIME        Mon Dec 14 09:36:22 2026
+RELEASE     789
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -3
+MODULE      /bas/789_REL/src/base/ni/niuxi.c
+LINE        1853
+DETAIL      NiPGetServByName: 'sapmsRQ2' not found
+SYSTEM CALL getaddrinfo
+COUNTER     1
+
+
+**** Log file opened at 2026-12-15 07:11:17.509997 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 56999
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 07:11:17.510014 [139913752139456] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 07:11:17.510019 [139913752139456] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 07:11:17.559818 [139913752139456] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7f401e2fbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7f401e365c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7f401e36c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7f401e363a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7f401e605f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7f401e28e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7f40347a32e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7f40347a2ba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7f40347ac9fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7f40347aa819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7f407554f8bb,0x928bb]
+
+
+2026-12-15 07:11:17.861804 [139913752139456] >> Error entry
+	[Handle: 139913257323344	ConvID: 20785525	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 07:14:23.707558 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 58780
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 07:14:23.707571 [139625251133120] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 07:14:23.707575 [139625251133120] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 07:14:23.769247 [139625251133120] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7efcf22fbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7efcf2365c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7efcf236c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7efcf2363a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7efcf2605f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7efcf228e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7efd483152e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7efd48314ba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7efd4831e9fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7efd4831c819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7efd498a88bb,0x928bb]
+
+
+2026-12-15 07:14:24.044462 [139625251133120] >> Error entry
+	[Handle: 139624756317296	ConvID: 21022741	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 07:14:46.624092 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 59348
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 07:14:46.624107 [139973437150912] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 07:14:46.624111 [139973437150912] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 07:14:46.675603 [139973437150912] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7f4e19afbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7f4e19b65c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7f4e19b6c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7f4e19b63a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7f4e19e05f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7f4e19a8e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7f4e6c50d2e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7f4e6c50cba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7f4e6c5169fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7f4e6c514819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7f4e70aa68bb,0x928bb]
+
+
+2026-12-15 07:14:46.955028 [139973437150912] >> Error entry
+	[Handle: 139973051328560	ConvID: 21054647	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 07:23:50.636582 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 62063
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 07:23:50.636595 [139789684688576] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 07:23:50.636599 [139789684688576] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 07:23:50.720983 [139789684688576] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7f2350afbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7f2350b65c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7f2350b6c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7f2350b63a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7f2350e05f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7f2350a8e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7f23a04d92e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7f23a04d8ba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7f23a04e29fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7f23a04e0819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7f23a3a708bb,0x928bb]
+
+
+2026-12-15 07:23:50.997806 [139789684688576] >> Error entry
+	[Handle: 139789441476768	ConvID: 21756672	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 07:26:34.790370 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 63266
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 07:26:34.790383 [140381979129536] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 07:26:34.790387 [140381979129536] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 07:26:34.845913 [140381979129536] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7fad38afbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7fad38b65c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7fad38b6c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7fad38b63a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7fad38e05f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7fad38a8e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7fad882b52e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7fad882b4ba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7fad882be9fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7fad882bc819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7fad8b74b8bb,0x928bb]
+
+
+2026-12-15 07:26:35.123832 [140381979129536] >> Error entry
+	[Handle: 140381542976416	ConvID: 21975811	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 07:59:57.374493 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 73931
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 07:59:57.374508 [139929346627264] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 07:59:57.374511 [139929346627264] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 07:59:57.459214 [139929346627264] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7f43d52fbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7f43d5365c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7f43d536c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7f43d5363a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7f43d5605f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7f43d528e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7f44240ab2e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7f44240aaba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7f44240b49fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7f44240b2819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7f4427e438bb,0x928bb]
+
+
+2026-12-15 07:59:57.733700 [139929346627264] >> Error entry
+	[Handle: 139929095022560	ConvID: 23815413	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 08:01:38.805366 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 74405
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 08:01:38.805380 [140591761381056] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 08:01:38.805384 [140591761381056] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 08:01:38.873602 [140591761381056] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7fddfaafbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7fddfab65c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7fddfab6c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7fddfab63a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7fddfae05f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7fddfaa8e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7fde501982e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7fde50197ba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7fde501a19fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7fde5019f819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7fde51f2c8bb,0x928bb]
+
+
+2026-12-15 08:01:39.151235 [140591761381056] >> Error entry
+	[Handle: 140591258176576	ConvID: 23939839	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 08:06:12.446542 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 76340
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 08:06:12.446564 [140183169136320] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 08:06:12.446568 [140183169136320] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 08:06:12.518550 [140183169136320] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7f7eedafbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7f7eedb65c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7f7eedb6c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7f7eedb63a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7f7eede05f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7f7eeda8e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7f7f444292e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7f7f44428ba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7f7f444329fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7f7f44430819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7f7f451bb8bb,0x928bb]
+
+
+2026-12-15 08:06:12.793207 [140183169136320] >> Error entry
+	[Handle: 140182900746272	ConvID: 24291484	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 08:14:35.753014 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 76789
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 08:14:35.753029 [140064680027840] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 08:14:35.753033 [140064680027840] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-15 08:15:53.880505 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 79768
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 08:15:53.880520 [139759627781824] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 08:15:53.880523 [139759627781824] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-15 08:22:54.597818 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 81620
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 08:22:54.597833 [140567736403648] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 08:22:54.597837 [140567736403648] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-15 09:01:19.338950 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 95670
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 09:01:19.338968 [140657410692800] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 09:01:19.338972 [140657410692800] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-15 09:56:27.587860 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 138393
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 09:56:27.587878 [140410911442624] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 09:56:27.587882 [140410911442624] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+2026-12-15 09:56:27.683829 [140410911442624] >> Info entry
+	throwRfcErrorMsg called at:
+	libsapnwrfc.so[S](RfcTrace::printStackTrace()+0x66)[0x7fb3f4afbb16,0xfbb16]
+
+	libsapnwrfc.so[S](RfcConnectionBase::throwRfcErrorMsg(int)+0x37)[0x7fb3f4b65c39,0x165c39]
+
+	libsapnwrfc.so[S](RfcConnectionBase::rfcReceive(RfcFunction*)+0x54)[0x7fb3f4b6c9dc,0x16c9dc]
+
+	libsapnwrfc.so[S](RfcConnectionBase::connect(RfcOptions&, _RFC_PROTOCOL_TYPE) [clone .cold]+0x111)[0x7fb3f4b63a0b,0x163a0b]
+
+	libsapnwrfc.so[S](RfcConnectionBase::openNew(RfcOptions&, _RFC_PROTOCOL_TYPE)+0x8e)[0x7fb3f4e05f5e,0x405f5e]
+
+	libsapnwrfc.so[S](RfcOpenConnection+0x156)[0x7fb3f4a8e67a,0x8e67a]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::ClientRFCService::openConnection(_RFC_CONNECTION_PARAMETER const*, unsigned int)+0x29)[0x7fb3f56b12e9,0x182e9]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BAPIClientConnectionManager::openConnection(_RFC_CONNECTION_PARAMETER*, unsigned int)+0x16)[0x7fb3f56b0ba6,0x17ba6]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::OpenConnectionWorker::Execute()+0xda)[0x7fb3f56ba9fa,0x219fa]
+
+	@sap-rfc+node-rfc-library.node[N](BAPI_Node_Library::Client::BaseWorker::OnExecute(Napi::Env)+0x19)[0x7fb3f56b8819,0x1f819]
+
+	node[C](node::ThreadPoolWork::ScheduleWork()::{lambda(uv_work_s*)#1}::_FUN(uv_work_s*)+0x34)[0x8b9de4,0x8b9de4]
+
+	node[threadpool.c:123](worker+0x90)[0x1a31ca0,0x1a31ca0]
+
+	libc.so.6[T][0x7fb4474a98bb,0x928bb]
+
+
+2026-12-15 09:56:28.072747 [140410911442624] >> Error entry
+	[Handle: 140410668223472	ConvID: 31379636	Socket: 1	Handle: 1	Host: localhost	Port: 20001	SubAccount: d97ffecf-5cab-42ba-ab45-9872080af3be	Virtual Host: idefix-rq2	Virtual Port: 00	User: sapbuild2erp	Client: 100	Language: 쀎	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Wählen Sie eine der installierten Sprachen aus
+
+**** Log file opened at 2026-12-15 09:57:16.891493 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 140498
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-6fxxf
+IP address                : 100.96.32.20
+IPv6 address              : fe80::89a:d4ff:fe17:1fc4
+Global trace level        : 0
+
+2026-12-15 09:57:16.891506 [140100491015872] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-15 09:57:16.891509 [140100491015872] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-16 06:23:58.456914 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 23421
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-fjqcw
+IP address                : 100.96.46.23
+IPv6 address              : fe80::884:bff:fe7e:d206
+Global trace level        : 0
+
+2026-12-16 06:23:58.456932 [140250378647232] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-16 06:23:58.456936 [140250378647232] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-22 06:11:31.381034 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 52532
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-2d7r8
+IP address                : 100.96.40.23
+IPv6 address              : fe80::8486:6bff:fe28:8e55
+Global trace level        : 0
+
+2026-12-22 06:11:31.381051 [140582735312576] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-22 06:11:31.381056 [140582735312576] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-22 06:19:01.901919 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 63324
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-2d7r8
+IP address                : 100.96.40.23
+IPv6 address              : fe80::8486:6bff:fe28:8e55
+Global trace level        : 0
+
+2026-12-22 06:19:01.901933 [140444482660032] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-22 06:19:01.901937 [140444482660032] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-22 06:21:03.030781 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 64406
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-2d7r8
+IP address                : 100.96.40.23
+IPv6 address              : fe80::8486:6bff:fe28:8e55
+Global trace level        : 0
+
+2026-12-22 06:21:03.030795 [139733741074112] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-22 06:21:03.030798 [139733741074112] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-22 07:41:27.826798 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 167520
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-2d7r8
+IP address                : 100.96.40.23
+IPv6 address              : fe80::8486:6bff:fe28:8e55
+Global trace level        : 0
+
+2026-12-22 07:41:27.826813 [140091557144256] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-22 07:41:27.826816 [140091557144256] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-22 08:47:48.915315 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 210463
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-2d7r8
+IP address                : 100.96.40.23
+IPv6 address              : fe80::8486:6bff:fe28:8e55
+Global trace level        : 0
+
+2026-12-22 08:47:48.915334 [140427025962688] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-22 08:47:48.915338 [140427025962688] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-22 08:49:03.129554 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 217530
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-2d7r8
+IP address                : 100.96.40.23
+IPv6 address              : fe80::8486:6bff:fe28:8e55
+Global trace level        : 0
+
+2026-12-22 08:49:03.129569 [139860476147392] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-22 08:49:03.129573 [139860476147392] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.

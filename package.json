@@ -1,0 +1,60 @@
+{
+  "name": "RFC_Test1",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-rfc/node-rfc-library": "^1.1.2",
+    "@sap/cds": "^10",
+    "@sap/cds-rfc": "^1.4.2"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^3",
+    "@sap/cds-dk": "^10",
+    "@sap/dev-cap-tools": "^1.31.0",
+    "cds-plugin-ui5": "^0.17.0",
+    "rimraf": "^5.0.5",
+    "mbt": "^1.2.49"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-rfc_test1": "cds watch --open rfctest1/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "undeploy": "cf undeploy RFC_Test1 --delete-services --delete-service-keys --delete-service-brokers",
+    "build": "rimraf resources mta_archives && mbt build --mtar archive",
+    "deploy": "cf deploy mta_archives/archive.mtar --retries 1"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "connectivity": true,
+      "destinations": true,
+      "auth": "dummy",
+      "RQ2CLNT100_CAP_TEST": {
+        "kind": "rfc",
+        "model": "srv/external/RQ2CLNT100_CAP_TEST",
+        "[production]": {
+          "credentials": {
+            "destination": "RQ2CLNT100_CAP_TEST"
+          }
+        }
+      },
+      "RQ2_CLNT100_RFC_Prin": {
+        "kind": "rfc",
+        "model": "srv/external/RQ2_CLNT100_RFC_Prin",
+        "[production]": {
+          "credentials": {
+            "destination": "RQ2_CLNT100_RFC_Prin"
+          }
+        }
+      }
+    }
+  },
+  "allowScripts": {
+    "@sap-rfc/node-rfc-library@1.1.2": true
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/rfc_test1"
+  ]
+}

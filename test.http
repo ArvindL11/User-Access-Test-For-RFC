@@ -1,0 +1,12 @@
+@server = http://localhost:4004
+# @userName =''
+# @Pass = ''
+
+POST {{server}}/odata/v4/rfctest/getContractDetails
+Content-Type: application/json
+Accept-Language: en-US
+
+{
+    "cnItem":"000010" ,
+    "salesCon":"0040034501"
+}

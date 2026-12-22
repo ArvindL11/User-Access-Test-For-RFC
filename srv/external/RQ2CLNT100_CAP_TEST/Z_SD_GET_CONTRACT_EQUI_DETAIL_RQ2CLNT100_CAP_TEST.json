@@ -1,0 +1,1887 @@
+{
+    "rfcName": "Z_SD_GET_CONTRACT_EQUI_DETAIL",
+    "import": [
+        {
+            "name": "I_CONTRACT_ITEM",
+            "nwrfcType": "RFCTYPE_NUM",
+            "abapType": "n",
+            "format": "",
+            "length": 6,
+            "decimals": 0,
+            "defaultValue": "",
+            "parameterText": "Sales Document Item",
+            "optional": true
+        },
+        {
+            "name": "I_SALES_CONTRACT",
+            "nwrfcType": "RFCTYPE_CHAR",
+            "abapType": "c",
+            "format": "",
+            "length": 10,
+            "decimals": 0,
+            "defaultValue": "",
+            "parameterText": "Sales Contract Document",
+            "optional": false
+        }
+    ],
+    "export": [],
+    "changing": [],
+    "table": [
+        {
+            "name": "T_EQUIP_ADDDETAILS",
+            "nwrfcType": "RFCTYPE_TABLE",
+            "abapType": "h",
+            "format": "",
+            "length": 269,
+            "decimals": 0,
+            "associatedType": "ALM_ME_ADD_HEADER_DATA",
+            "tableFields": [
+                {
+                    "name": "OBJNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 0
+                },
+                {
+                    "name": "MANFACTURE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 18
+                },
+                {
+                    "name": "MANCOUNTRY",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 48
+                },
+                {
+                    "name": "MANMODEL",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 20,
+                    "decimals": 0,
+                    "offset": 51
+                },
+                {
+                    "name": "CONSTYEAR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 71
+                },
+                {
+                    "name": "CONSTMONTH",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 75
+                },
+                {
+                    "name": "MANPARNO",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 77
+                },
+                {
+                    "name": "MANSERNO",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 107
+                },
+                {
+                    "name": "ABCINDIC",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 137
+                },
+                {
+                    "name": "SORTFIELD",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 138
+                },
+                {
+                    "name": "OBJ_WEIGHT",
+                    "nwrfcType": "RFCTYPE_BCD",
+                    "abapType": "p",
+                    "format": "",
+                    "length": 7,
+                    "decimals": 3,
+                    "offset": 168
+                },
+                {
+                    "name": "OBJ_SIZE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 175
+                },
+                {
+                    "name": "INVENTORY",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 25,
+                    "decimals": 0,
+                    "offset": 193
+                },
+                {
+                    "name": "START_FROM",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 218
+                },
+                {
+                    "name": "GEWEI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 226
+                },
+                {
+                    "name": "CITY2",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 229
+                }
+            ],
+            "defaultValue": "",
+            "parameterText": "Additional attributes in the header data of technical object",
+            "optional": true
+        },
+        {
+            "name": "T_EQUI_HEADER",
+            "nwrfcType": "RFCTYPE_TABLE",
+            "abapType": "h",
+            "format": "",
+            "length": 1598,
+            "decimals": 0,
+            "associatedType": "ALM_ME_TOB_HEADER",
+            "tableFields": [
+                {
+                    "name": "EQUNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 0
+                },
+                {
+                    "name": "TPLNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 18
+                },
+                {
+                    "name": "FUNCLOC_DISP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 48
+                },
+                {
+                    "name": "BEGRU",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 88
+                },
+                {
+                    "name": "EQTYP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 92
+                },
+                {
+                    "name": "EQART",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 93
+                },
+                {
+                    "name": "LVORM",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 103
+                },
+                {
+                    "name": "INVNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 25,
+                    "decimals": 0,
+                    "offset": 104
+                },
+                {
+                    "name": "GROES",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 129
+                },
+                {
+                    "name": "BRGEW",
+                    "nwrfcType": "RFCTYPE_BCD",
+                    "abapType": "p",
+                    "format": "",
+                    "length": 7,
+                    "decimals": 3,
+                    "offset": 147
+                },
+                {
+                    "name": "GEWEI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 154
+                },
+                {
+                    "name": "ANSDT",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 157
+                },
+                {
+                    "name": "ANSWT",
+                    "nwrfcType": "RFCTYPE_BCD",
+                    "abapType": "p",
+                    "format": "",
+                    "length": 7,
+                    "decimals": 2,
+                    "offset": 165
+                },
+                {
+                    "name": "WAERS",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 5,
+                    "decimals": 0,
+                    "offset": 172
+                },
+                {
+                    "name": "ELIEF",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 177
+                },
+                {
+                    "name": "GWLEN",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 187
+                },
+                {
+                    "name": "GWLDT",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 195
+                },
+                {
+                    "name": "WDBWT",
+                    "nwrfcType": "RFCTYPE_BCD",
+                    "abapType": "p",
+                    "format": "",
+                    "length": 7,
+                    "decimals": 2,
+                    "offset": 203
+                },
+                {
+                    "name": "HERST",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 210
+                },
+                {
+                    "name": "HERLD",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 240
+                },
+                {
+                    "name": "HZEIN",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 243
+                },
+                {
+                    "name": "SERGE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 273
+                },
+                {
+                    "name": "TYPBZ",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 20,
+                    "decimals": 0,
+                    "offset": 303
+                },
+                {
+                    "name": "BAUJJ",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 323
+                },
+                {
+                    "name": "BAUMM",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 327
+                },
+                {
+                    "name": "APLKZ",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 329
+                },
+                {
+                    "name": "AULDT",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 330
+                },
+                {
+                    "name": "INBDT",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 338
+                },
+                {
+                    "name": "EQLFN",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 346
+                },
+                {
+                    "name": "GWLDV",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 349
+                },
+                {
+                    "name": "OBJNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 22,
+                    "decimals": 0,
+                    "offset": 357
+                },
+                {
+                    "name": "EQSNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 379
+                },
+                {
+                    "name": "CUOBJ",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 397
+                },
+                {
+                    "name": "KRFKZ",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 415
+                },
+                {
+                    "name": "KMATN",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 416
+                },
+                {
+                    "name": "MATNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 456
+                },
+                {
+                    "name": "SERNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 496
+                },
+                {
+                    "name": "WERK",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 514
+                },
+                {
+                    "name": "LAGER",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 518
+                },
+                {
+                    "name": "CHARGE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 522
+                },
+                {
+                    "name": "KUNDE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 532
+                },
+                {
+                    "name": "WARPL",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 12,
+                    "decimals": 0,
+                    "offset": 542
+                },
+                {
+                    "name": "IMRC_POINT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 12,
+                    "decimals": 0,
+                    "offset": 554
+                },
+                {
+                    "name": "REVLV",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 566
+                },
+                {
+                    "name": "MGANR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 20,
+                    "decimals": 0,
+                    "offset": 568
+                },
+                {
+                    "name": "BEGRUI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 588
+                },
+                {
+                    "name": "S_EQUI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 589
+                },
+                {
+                    "name": "S_SERIAL",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 590
+                },
+                {
+                    "name": "S_KONFI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 591
+                },
+                {
+                    "name": "S_SALE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 592
+                },
+                {
+                    "name": "S_FHM",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 593
+                },
+                {
+                    "name": "S_ELSE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 594
+                },
+                {
+                    "name": "S_ISU",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 595
+                },
+                {
+                    "name": "S_EQBS",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 596
+                },
+                {
+                    "name": "S_FLEET",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 597
+                },
+                {
+                    "name": "BSTVP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 598
+                },
+                {
+                    "name": "SPARTE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 599
+                },
+                {
+                    "name": "HANDLE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 22,
+                    "decimals": 0,
+                    "offset": 601
+                },
+                {
+                    "name": "TSEGTP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 623
+                },
+                {
+                    "name": "EMATN",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 633
+                },
+                {
+                    "name": "DATBI",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 673
+                },
+                {
+                    "name": "EQUZN",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 681
+                },
+                {
+                    "name": "TIMBI",
+                    "nwrfcType": "RFCTYPE_TIME",
+                    "abapType": "t",
+                    "format": "HHMMSS",
+                    "length": 6,
+                    "decimals": 0,
+                    "offset": 684
+                },
+                {
+                    "name": "ESTAI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 690
+                },
+                {
+                    "name": "ESTAE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 691
+                },
+                {
+                    "name": "DATAB",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 695
+                },
+                {
+                    "name": "IWERK",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 703
+                },
+                {
+                    "name": "IWERKI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 707
+                },
+                {
+                    "name": "SUBMT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 708
+                },
+                {
+                    "name": "MAPAR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 748
+                },
+                {
+                    "name": "HEQUI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 18,
+                    "decimals": 0,
+                    "offset": 778
+                },
+                {
+                    "name": "INGRP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 796
+                },
+                {
+                    "name": "INGRPI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 799
+                },
+                {
+                    "name": "PM_OBJTY",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 800
+                },
+                {
+                    "name": "TIDNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 25,
+                    "decimals": 0,
+                    "offset": 802
+                },
+                {
+                    "name": "TIDNRI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 827
+                },
+                {
+                    "name": "KUND1",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 828
+                },
+                {
+                    "name": "KUND2",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 838
+                },
+                {
+                    "name": "KUND3",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 848
+                },
+                {
+                    "name": "LIZNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 20,
+                    "decimals": 0,
+                    "offset": 858
+                },
+                {
+                    "name": "RBNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 9,
+                    "decimals": 0,
+                    "offset": 878
+                },
+                {
+                    "name": "RBNR_I",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 887
+                },
+                {
+                    "name": "IBLNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 888
+                },
+                {
+                    "name": "BLDAT",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 898
+                },
+                {
+                    "name": "LVORM_Z",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 906
+                },
+                {
+                    "name": "EQLFN_Z",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 907
+                },
+                {
+                    "name": "WKCTR",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 910
+                },
+                {
+                    "name": "WKCTRI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 918
+                },
+                {
+                    "name": "SPRAS",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 919
+                },
+                {
+                    "name": "KZLTX",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 920
+                },
+                {
+                    "name": "SHTXT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 921
+                },
+                {
+                    "name": "MLANG",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 961
+                },
+                {
+                    "name": "TPLKZ",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 5,
+                    "decimals": 0,
+                    "offset": 962
+                },
+                {
+                    "name": "FLTYP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 967
+                },
+                {
+                    "name": "TPLMA",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 968
+                },
+                {
+                    "name": "TPLMA_DISP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 998
+                },
+                {
+                    "name": "TRPNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 1038
+                },
+                {
+                    "name": "PSTAE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1068
+                },
+                {
+                    "name": "SUBMTI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1072
+                },
+                {
+                    "name": "MAPARI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1073
+                },
+                {
+                    "name": "IEQUI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1074
+                },
+                {
+                    "name": "IEQUII",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1075
+                },
+                {
+                    "name": "EINZL",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1076
+                },
+                {
+                    "name": "POSNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1077
+                },
+                {
+                    "name": "ISTYP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1081
+                },
+                {
+                    "name": "PREMS",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 1082
+                },
+                {
+                    "name": "ILOAN",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 12,
+                    "decimals": 0,
+                    "offset": 1092
+                },
+                {
+                    "name": "ABCKZ",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1104
+                },
+                {
+                    "name": "ABCKZI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1105
+                },
+                {
+                    "name": "EQFNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 1106
+                },
+                {
+                    "name": "EQFNRI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1136
+                },
+                {
+                    "name": "SWERK",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1137
+                },
+                {
+                    "name": "SWERKI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1141
+                },
+                {
+                    "name": "STORT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 1142
+                },
+                {
+                    "name": "STORTI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1152
+                },
+                {
+                    "name": "MSGRP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 1153
+                },
+                {
+                    "name": "MSGRPI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1161
+                },
+                {
+                    "name": "BEBER",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 1162
+                },
+                {
+                    "name": "BEBERI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1165
+                },
+                {
+                    "name": "CR_OBJTY",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 1166
+                },
+                {
+                    "name": "PPSID",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 1168
+                },
+                {
+                    "name": "PPSIDI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1176
+                },
+                {
+                    "name": "GSBER",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1177
+                },
+                {
+                    "name": "GSBERI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1181
+                },
+                {
+                    "name": "KOKRS",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1182
+                },
+                {
+                    "name": "KOKRSI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1186
+                },
+                {
+                    "name": "KOSTL",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 1187
+                },
+                {
+                    "name": "KOSTLI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1197
+                },
+                {
+                    "name": "PROID",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 1198
+                },
+                {
+                    "name": "PROIDI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1206
+                },
+                {
+                    "name": "BUKRS",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1207
+                },
+                {
+                    "name": "BUKRSI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1211
+                },
+                {
+                    "name": "ANLNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 12,
+                    "decimals": 0,
+                    "offset": 1212
+                },
+                {
+                    "name": "ANLNRI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1224
+                },
+                {
+                    "name": "ANLUN",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1225
+                },
+                {
+                    "name": "ANLUNI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1229
+                },
+                {
+                    "name": "DAUFN",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 12,
+                    "decimals": 0,
+                    "offset": 1230
+                },
+                {
+                    "name": "DAUFNI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1242
+                },
+                {
+                    "name": "AUFNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 12,
+                    "decimals": 0,
+                    "offset": 1243
+                },
+                {
+                    "name": "AUFNRI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1255
+                },
+                {
+                    "name": "TPLNRI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1256
+                },
+                {
+                    "name": "VKORG",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1257
+                },
+                {
+                    "name": "VKORGI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1261
+                },
+                {
+                    "name": "VTWEG",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 1262
+                },
+                {
+                    "name": "VTWEGI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1264
+                },
+                {
+                    "name": "SPART",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 1265
+                },
+                {
+                    "name": "SPARTI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1267
+                },
+                {
+                    "name": "ADRNR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 1268
+                },
+                {
+                    "name": "ADRNRI",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1278
+                },
+                {
+                    "name": "OWNER",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 1279
+                },
+                {
+                    "name": "VKBUR",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 1280
+                },
+                {
+                    "name": "VKGRP",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 1284
+                },
+                {
+                    "name": "HEQUI_SHTXT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 1287
+                },
+                {
+                    "name": "TPLNR_SHTXT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 1327
+                },
+                {
+                    "name": "TPLMA_SHTXT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 1367
+                },
+                {
+                    "name": "XA_STAT_PROF",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 1407
+                },
+                {
+                    "name": "NAME1",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 1415
+                },
+                {
+                    "name": "STREET",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 60,
+                    "decimals": 0,
+                    "offset": 1455
+                },
+                {
+                    "name": "POST_CODE1",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 1515
+                },
+                {
+                    "name": "CITY1",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 40,
+                    "decimals": 0,
+                    "offset": 1525
+                },
+                {
+                    "name": "COUNTRY",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 1565
+                },
+                {
+                    "name": "TEL_NUMBER",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 1568
+                }
+            ],
+            "defaultValue": "",
+            "parameterText": "Header Data for Technical Object",
+            "optional": true
+        },
+        {
+            "name": "T_EQUI_WARRANTIES",
+            "nwrfcType": "RFCTYPE_TABLE",
+            "abapType": "h",
+            "format": "",
+            "length": 70,
+            "decimals": 0,
+            "associatedType": "ALM_ME_TOB_WARRANTY",
+            "tableFields": [
+                {
+                    "name": "TECHNICAL_OBJECT",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 22,
+                    "decimals": 0,
+                    "offset": 0
+                },
+                {
+                    "name": "WARRANTY_CATEGORY",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 22
+                },
+                {
+                    "name": "WARRANTY_TYPE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 23
+                },
+                {
+                    "name": "WARRANTY_START",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 24
+                },
+                {
+                    "name": "WARRANTY_END",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 32
+                },
+                {
+                    "name": "MASTER_WARRANTY",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 20,
+                    "decimals": 0,
+                    "offset": 40
+                },
+                {
+                    "name": "CHECK_RESULT",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 2,
+                    "decimals": 0,
+                    "offset": 60
+                },
+                {
+                    "name": "CHECK_DATE",
+                    "nwrfcType": "RFCTYPE_DATE",
+                    "abapType": "d",
+                    "format": "YYYYMMDD",
+                    "length": 8,
+                    "decimals": 0,
+                    "offset": 62
+                }
+            ],
+            "defaultValue": "",
+            "parameterText": "Warranty Data for Technical Object",
+            "optional": true
+        },
+        {
+            "name": "T_RETURN",
+            "nwrfcType": "RFCTYPE_TABLE",
+            "abapType": "h",
+            "format": "",
+            "length": 548,
+            "decimals": 0,
+            "associatedType": "BAPIRET2",
+            "tableFields": [
+                {
+                    "name": "TYPE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 1,
+                    "decimals": 0,
+                    "offset": 0
+                },
+                {
+                    "name": "ID",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 20,
+                    "decimals": 0,
+                    "offset": 1
+                },
+                {
+                    "name": "NUMBER",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 3,
+                    "decimals": 0,
+                    "offset": 21
+                },
+                {
+                    "name": "MESSAGE",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 220,
+                    "decimals": 0,
+                    "offset": 24
+                },
+                {
+                    "name": "LOG_NO",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 20,
+                    "decimals": 0,
+                    "offset": 244
+                },
+                {
+                    "name": "LOG_MSG_NO",
+                    "nwrfcType": "RFCTYPE_NUM",
+                    "abapType": "n",
+                    "format": "",
+                    "length": 6,
+                    "decimals": 0,
+                    "offset": 264
+                },
+                {
+                    "name": "MESSAGE_V1",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 50,
+                    "decimals": 0,
+                    "offset": 270
+                },
+                {
+                    "name": "MESSAGE_V2",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 50,
+                    "decimals": 0,
+                    "offset": 320
+                },
+                {
+                    "name": "MESSAGE_V3",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 50,
+                    "decimals": 0,
+                    "offset": 370
+                },
+                {
+                    "name": "MESSAGE_V4",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 50,
+                    "decimals": 0,
+                    "offset": 420
+                },
+                {
+                    "name": "PARAMETER",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 32,
+                    "decimals": 0,
+                    "offset": 470
+                },
+                {
+                    "name": "ROW",
+                    "nwrfcType": "RFCTYPE_INT",
+                    "abapType": "i",
+                    "format": "",
+                    "length": 4,
+                    "decimals": 0,
+                    "offset": 504
+                },
+                {
+                    "name": "FIELD",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 30,
+                    "decimals": 0,
+                    "offset": 508
+                },
+                {
+                    "name": "SYSTEM",
+                    "nwrfcType": "RFCTYPE_CHAR",
+                    "abapType": "c",
+                    "format": "",
+                    "length": 10,
+                    "decimals": 0,
+                    "offset": 538
+                }
+            ],
+            "defaultValue": "",
+            "parameterText": "Return Parameter",
+            "optional": true
+        }
+    ]
+}
