@@ -27,7 +27,7 @@
     "requires": {
       "connectivity": true,
       "destinations": true,
-      "auth": "dummy",
+      "auth": "xsuaa",
       "RQ2CLNT100_CAP_TEST": {
         "kind": "rfc",
         "model": "srv/external/RQ2CLNT100_CAP_TEST",
