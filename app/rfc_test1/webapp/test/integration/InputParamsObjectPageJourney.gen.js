@@ -25,7 +25,7 @@ sap.ui.define([
         QUnit.module("InputParamsObjectPageObjectPage journey");
 
         opaTest("Navigate to InputParamsObjectPageObjectPage", function (Given, When, Then) {
-            Given.iResetMockData({ ServiceUri: "/odata/v4/rfctest/" });
+            Given.iResetMockData({ ServiceUri: "/rfcTestRetry/" });
             Given.iResetTestData();
             Given.iStartMyApp();
             When.onTheInputParamsListGenerated.onFilterBar().iExecuteSearch();

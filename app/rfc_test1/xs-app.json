@@ -3,9 +3,9 @@
   "authenticationMethod": "route",
   "routes": [
     {
-      "source": "^/odata/v4/rfctest/(.*)$",
-      "target": "/odata/v4/rfctest/$1",
-      "destination": "srv-api",
+      "source": "^/rfcTestRetry/(.*)$",
+      "target": "/rfcTestRetry/$1",
+      "destination": "rfc_test1-srv-api",
       "authenticationType": "xsuaa",
       "csrfProtection": false
     },

@@ -2,11 +2,12 @@
 # @userName =''
 # @Pass = ''
 
-POST {{server}}/odata/v4/rfctest/getContractDetails
+POST {{server}}/rfcTestRetry/getContractDetails
 Content-Type: application/json
 Accept-Language: en-US
 
 {
     "cnItem":"000010" ,
-    "salesCon":"0040034501"
+    "salesCon":"0040034501",
+    "destination": "RQ2_CLNT100_RFC_Prin"
 }

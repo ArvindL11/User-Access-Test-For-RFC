@@ -22,7 +22,7 @@
 		},
 		"dataSources": {
 			"mainService": {
-				"uri": "/odata/v4/rfctest/",
+				"uri": "/rfcTestRetry/",
 				"type": "OData",
 				"settings": {
 					"annotations": [],
@@ -137,7 +137,7 @@
 	},
 	"sap.cloud": {
 		"public": true,
-		"service": "RFCTest"
+		"service": "rfcTestRetry"
 	},
 	"sap.fiori": {
 		"registrationIds": [],

@@ -27,7 +27,7 @@ sap.ui.define([
         const defaultTableId = "";
 
         opaTest("Start application", function (Given, When, Then) {
-            Given.iResetMockData({ ServiceUri: "/odata/v4/rfctest/" });
+            Given.iResetMockData({ ServiceUri: "/rfcTestRetry/" });
             Given.iResetTestData();
             Given.iStartMyApp();
 

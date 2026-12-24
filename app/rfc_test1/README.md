@@ -7,7 +7,7 @@
 |**Generation Platform**<br>SAP Business Application Studio|
 |**Template Used**<br>List Report Page V4|
 |**Service Type**<br>Local CAP|
-|**Service URL**<br>http://localhost:4004/odata/v4/rfctest/|
+|**Service URL**<br>http://localhost:4004/rfcTestRetry/|
 |**Module Name**<br>rfc_test1|
 |**Application Title**<br>Users Test for the RFC access|
 |**Namespace**<br>|

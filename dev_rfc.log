@@ -829,3 +829,51 @@ Please ask your system administrator to activate uuidd according to SAP note 139
 
 2026-12-22 08:49:03.129573 [139860476147392] >> Info entry
 	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-23 09:06:49.418641 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 130206
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-kkjsv
+IP address                : 100.96.26.47
+IPv6 address              : fe80::c0a5:cdff:fe68:f31b
+Global trace level        : 0
+
+2026-12-23 09:06:49.418658 [139620243199680] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-23 09:06:49.418663 [139620243199680] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.
+
+**** Log file opened at 2026-12-23 09:34:08.201536 UTC+00:00 (GMT), Encoding UTF-8
+NW RFC Library: SDK variant, Release 770 Patch Level 19
+Compilation date          : Oct 31 2024 17:11:11
+CPIC library              : 789.2024.02.29 version 3
+NI library                : 40
+Kernel Release            : 789 Patch Level 313
+Current working directory : /home/user/projects/RFC_Test1
+Program                   : node
+Process ID                : 140293
+User                      : user
+Hardware                  : AMD/Intel x86_64 with Linux x86_64
+Operating_system          : Linux 6.12.114-cloud-amd64
+Hostname                  : workspaces-ws-fuu8t-deployment-7fbb65fdb-kkjsv
+IP address                : 100.96.26.47
+IPv6 address              : fe80::c0a5:cdff:fe68:f31b
+Global trace level        : 0
+
+2026-12-23 09:34:08.201551 [140253733500608] >> Error entry
+	The UUID daemon (uuidd) is not active.
+Please ask your system administrator to activate uuidd according to SAP note 1391070.
+
+2026-12-23 09:34:08.201555 [140253733500608] >> Info entry
+	Did not find config file /home/user/projects/RFC_Test1/sapnwrfc.ini.

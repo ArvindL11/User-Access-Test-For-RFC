@@ -12,7 +12,7 @@ module.exports = async (srv) => {
             return fmResult
         }
         catch (err) {
-            logger.error(err.message);
+            logger.error("Error in getting RFC: ",err.message);
             return err.message;
         }
     })

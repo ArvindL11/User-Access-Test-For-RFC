@@ -61,7 +61,7 @@ modules:
     build-result: resources
     requires:
     - artifacts:
-      - rfc_test1.zip
+      - rfctest1.zip
       name: rfc_test1
       target-path: resources/
 - name: rfc_test1
